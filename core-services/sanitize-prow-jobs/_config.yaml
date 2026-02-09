@@ -3696,7 +3696,7 @@ buildFarm:
       - stolostron-governance-policy-propagator-release-2.12-presubmits.yaml
       - stolostron-governance-policy-propagator-release-2.11-presubmits.yaml
       - openshift-dedicated-admin-operator-master-presubmits.yaml
-      - openshift-online-rosa-regional-frontend-api-main-presubmits.yaml
+      - openshift-online-rosa-regional-platform-api-main-presubmits.yaml
       - openshift-origin-metrics-release-3.11-presubmits.yaml
       - openshift-node-problem-detector-release-4.9-presubmits.yaml
       - openshift-eng-art-tools-main-presubmits.yaml
